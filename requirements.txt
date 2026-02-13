@@ -1,0 +1,46 @@
+# ============================================
+# confluence-bridge-mcp - Dependencies
+# ============================================
+# MCP Server for Confluence Cloud Integration
+# ============================================
+
+# Core MCP SDK
+# Official Model Context Protocol SDK for Python
+mcp>=1.0.0
+
+# Confluence API Client
+# Stable and well-maintained library for Atlassian products
+atlassian-python-api>=3.41.0
+
+# Markdown Processing
+# Convert Markdown to HTML for Confluence storage format
+markdown>=3.5.0
+
+# Environment Configuration
+# Secure handling of API keys and credentials
+python-dotenv>=1.0.0
+
+# HTTP Client (dependency of atlassian-python-api, explicit for version control)
+requests>=2.31.0
+
+# Type Hints Support (Python 3.9+ compatibility)
+typing-extensions>=4.9.0
+
+# Async Support for MCP
+anyio>=4.2.0
+
+# Logging Enhancement
+structlog>=24.1.0
+
+# Data Validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# ============================================
+# Development Dependencies (optional)
+# ============================================
+# pytest>=8.0.0
+# pytest-asyncio>=0.23.0
+# black>=24.1.0
+# ruff>=0.1.0
+# mypy>=1.8.0
